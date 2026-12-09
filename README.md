@@ -33,4 +33,5 @@
   <a href="https://www.linkedin.com/in/fernandofilho-9047a21a0/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:fernandoasfilho74@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
   <a href="https://www.instagram.com/ferdnandalf/" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+  <a href="https://ferdnando.itch.io/" target="_blank"><img src="https://img.shields.io/badge/-itch.io-%23FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white" alt="itch.io"></a>
 </div>
