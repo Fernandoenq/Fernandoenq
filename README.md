@@ -54,6 +54,7 @@
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Fernandoenq/Fernandoenq/output/pacman-contribution-graph.svg" />
     <img alt="Pac-Man Contribution Graph" src="https://raw.githubusercontent.com/Fernandoenq/Fernandoenq/output/pacman-contribution-graph-dark.svg" width="100%" />
   </picture>
+  <p><sub>Auto-generated daily from 1,500+ annual public &amp; private engineering contributions via GitHub Actions</sub></p>
 </div>
 
 ---

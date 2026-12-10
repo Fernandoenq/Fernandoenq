@@ -16,13 +16,23 @@ jobs:
     timeout-minutes: 10
 
     steps:
-      - name: Generate Pac-Man Contribution SVGs
-        uses: abozanona/pacman-contribution-graph@main
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
         with:
-          github_user_name: ${{ github.repository_owner }}
-          games: "pacman"
-          player_style: "opportunistic"
-          hide_month_labels: "false"
+          node-version: "22"
+
+      - name: Install Pac-Man renderer
+        run: npm install --no-save --no-audit --no-fund pacman-contribution-graph@5.5.2
+
+      - name: Generate percentile-calibrated Pac-Man SVGs (public + private contributions)
+        env:
+          GITHUB_USER_NAME: ${{ github.repository_owner }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_PAT: ${{ secrets.GH_PAT }}
+        run: node .github/scripts/generate-pacman.mjs
 
       - name: Push SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v5
