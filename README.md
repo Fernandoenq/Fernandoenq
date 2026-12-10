@@ -5,6 +5,12 @@
 <br/>
 
 <p align="center">
+  <a href="https://fernandoenq.github.io/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio_%26_Releases-22D3EE?style=for-the-badge&logo=githubpages&logoColor=0d1117&labelColor=0d1117" alt="Portfolio" />
+  </a>&nbsp;
+  <a href="https://fernandoenq.github.io/skape/" target="_blank">
+    <img src="https://img.shields.io/badge/Live_3D_WebGL_Studio-34D399?style=for-the-badge&logo=threedotjs&logoColor=0d1117&labelColor=0d1117" alt="Live 3D WebGL Studio" />
+  </a>&nbsp;
   <a href="https://www.linkedin.com/in/fernandofilho-9047a21a0/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117" alt="LinkedIn" />
   </a>&nbsp;
@@ -18,7 +24,7 @@
     <img src="https://img.shields.io/badge/Sketchfab-1CAAD9?style=for-the-badge&logo=sketchfab&logoColor=white&labelColor=0d1117" alt="Sketchfab" />
   </a>&nbsp;
   <a href="mailto:fernandoasfilho74@gmail.com">
-    <img src="https://img.shields.io/badge/Contact-22D3EE?style=for-the-badge&logo=gmail&logoColor=0d1117&labelColor=0d1117" alt="Email" />
+    <img src="https://img.shields.io/badge/Contact-818CF8?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117" alt="Email" />
   </a>
 </p>
 
