@@ -5,8 +5,11 @@
 <br/>
 
 <p align="center">
-  <a href="https://fernandoenq.github.io/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio_%26_Releases-22D3EE?style=for-the-badge&logo=githubpages&logoColor=0d1117&labelColor=0d1117" alt="Portfolio" />
+  <a href="https://fernandoenq.github.io/?lang=en" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio_(EN_%2F_PT--BR)-22D3EE?style=for-the-badge&logo=githubpages&logoColor=0d1117&labelColor=0d1117" alt="Portfolio (EN / PT-BR)" />
+  </a>&nbsp;
+  <a href="https://fernandoenq.github.io/?lang=pt-pt" target="_blank">
+    <img src="https://img.shields.io/badge/Portef%C3%B3lio_(PT--PT_%E2%82%AC)-10B981?style=for-the-badge&logo=githubpages&logoColor=0d1117&labelColor=0d1117" alt="Portefólio Portugal (PT-PT)" />
   </a>&nbsp;
   <a href="https://fernandoenq.github.io/skape/" target="_blank">
     <img src="https://img.shields.io/badge/Live_3D_WebGL_Studio-34D399?style=for-the-badge&logo=threedotjs&logoColor=0d1117&labelColor=0d1117" alt="Live 3D WebGL Studio" />
@@ -27,6 +30,14 @@
     <img src="https://img.shields.io/badge/Contact-818CF8?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117" alt="Email" />
   </a>
 </p>
+
+<div align="center">
+  <sub>
+    <b>International B2B Software Architecture &amp; White-Label Engineering</b> (Portugal / EU · Brazil · Global)<br/>
+    Ex-DevOps Tech Lead for 15+ Mega-Festival Systems (<b>Rock in Rio, Lollapalooza, The Town</b>) · <b>BTG Pactual</b> Alum · <b>Unity Asset Store</b> Publisher · National Robotics Champion (<b>RoboCup France</b> Nominee)<br/>
+    🕒 <b>09:30–18:00 Lisbon/London Overlap</b> &nbsp;·&nbsp; 🛡️ <b>GDPR / RGPD Privacy-by-Design</b> &nbsp;·&nbsp; 💶 <b>EU SEPA (€) &amp; International B2B Commercial Invoicing</b>
+  </sub>
+</div>
 
 ---
 
